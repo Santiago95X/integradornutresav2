@@ -22,10 +22,10 @@ public class ObjetivoNutricional {
     private UUID id;
 
     @Column(name = "descripcion", nullable = false, length = 200)
-    private String descripcion;
+    private String descripción;
 
     @Column(name = "meta_calorias", nullable = false)
-    private Integer metaCalorias;
+    private Integer metaCalorías;
 
     @Column(name = "fecha_inicio", nullable = false)
     private LocalDate fechaInicio;
@@ -41,10 +41,10 @@ public class ObjetivoNutricional {
     public ObjetivoNutricional() {
     }
 
-    public ObjetivoNutricional(String descripcion, Integer metaCalorias,
+    public ObjetivoNutricional(String descripción, Integer metaCalorías,
                                LocalDate fechaInicio, LocalDate fechaFin) {
-        this.descripcion = descripcion;
-        this.metaCalorias = metaCalorias;
+        this.descripción = descripción;
+        this.metaCalorías = metaCalorías;
         this.fechaInicio = fechaInicio;
         this.fechaFin = fechaFin;
     }
@@ -57,20 +57,20 @@ public class ObjetivoNutricional {
         this.id = id;
     }
 
-    public String getDescripcion() {
-        return descripcion;
+    public String getDescripción() {
+        return descripción;
     }
 
-    public void setDescripcion(String descripcion) {
-        this.descripcion = descripcion;
+    public void setDescripción(String descripción) {
+        this.descripción = descripción;
     }
 
-    public Integer getMetaCalorias() {
-        return metaCalorias;
+    public Integer getMetaCalorías() {
+        return metaCalorías;
     }
 
-    public void setMetaCalorias(Integer metaCalorias) {
-        this.metaCalorias = metaCalorias;
+    public void setMetaCalorías(Integer metaCalorías) {
+        this.metaCalorías = metaCalorías;
     }
 
     public LocalDate getFechaInicio() {
