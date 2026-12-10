@@ -17,4 +17,6 @@ public interface IAlérgenoRepositorio extends JpaRepository<Alergeno, UUID> {
     List<Alergeno> findByNivelRiesgo(NivelRiesgo nivelRiesgo);
 
     List<Alergeno> findByActivoTrue();
+
+    boolean existsByNombreIgnoreCase(String nombre);
 }
